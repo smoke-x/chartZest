@@ -1,0 +1,76 @@
+/* Licensed embeds remain visually separate from ChartZest quote feeds. */
+.CHF{background:#e93244;color:#fff}
+.CHF:before{content:"+";font-weight:bold;font-size:1.5em}
+.CAD{background:linear-gradient(90deg,#e33742 26%,#fff 26%,#fff 74%,#e33742 74%);color:#d61d39}
+.CAD:before{content:"✦";font-size:.9em}
+.AUD{background:radial-gradient(circle at 65% 40%,white 0 7%,transparent 9%),radial-gradient(circle at 38% 68%,white 0 9%,transparent 10%),#214ba3}
+.unpriced{color:var(--sub)!important}
+.chg.unpriced{background:var(--hover)}
+.price-link,.ticker-external{font-size:12px;color:var(--accent);font-weight:500;white-space:nowrap}
+.ticker .ticker-external{grid-column:2/-1;display:flex;align-items:center;gap:8px;justify-content:flex-end;letter-spacing:0}
+.ticker.stale-symbol strong:after{content:'◷';font-size:12px;color:var(--red)}
+.detail-meta small{display:block;margin-top:5px}
+.data-key,.feed-explain{font-size:13px;color:var(--sub);line-height:1.55}
+.data-key{padding:0 23px 15px}
+.feed-explain{padding:10px 12px;border-radius:8px;background:var(--wash)}
+.hybrid{overflow:hidden}
+.hybrid.compact-chart{height:var(--ch)}
+.hybrid .tv-bar{gap:9px;flex-wrap:wrap;height:auto;min-height:48px;padding:6px 12px}
+.hybrid .tv-bar .symbol-pick{min-width:0}
+.source-banner,.chart-meta{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--hair);background:var(--hover);padding:9px 15px;color:var(--sub);font-size:13px}
+.source-banner{flex-wrap:wrap;row-gap:5px}
+.source-banner>span{font-weight:500;color:var(--text)}
+.source-banner .textbtn{margin-left:auto;line-height:20px;font-size:13px}
+.metal-live{flex-wrap:wrap;padding:0;font-size:12px}
+.metal-live [data-spot]{display:inline-flex;align-items:baseline;gap:8px}
+.metal-live b{font-size:14px;color:var(--ink)}
+.tv-byline>a{flex:none}
+.hybrid .tv-byline>span{flex:1;line-height:1.45}
+.access-panel{flex:1;min-height:0;display:grid;place-items:center;padding:24px;overflow:auto}
+.exchange-message{text-align:center;display:grid;justify-items:center;align-content:center;gap:16px;max-width:420px}
+.exchange-message h2{font-size:24px}
+.exchange-message p,.ref-content p{font-size:15px;line-height:1.6;color:var(--sub)}
+.access-panel.small-panel{padding:10px}
+.access-panel.small-panel .exchange-message{gap:9px}
+.access-panel.small-panel h2{font-size:18px}
+.access-link{display:inline-flex;align-items:center;justify-content:center;color:white;background:var(--cta);border:0}
+.access-link:hover{color:white;background:#5139d6}
+.ref-content{width:min(780px,94%);display:flex;flex-direction:column;gap:12px;margin:auto}
+.ref-content>svg{width:100%;height:min(28vh,300px);background:repeating-linear-gradient(transparent,transparent calc(25% - 1px),var(--hair) calc(25% - 1px),var(--hair) 25%);color:var(--accent)}
+.ref-price h2{font-size:29px;margin:8px 0}
+.small-panel .ref-content{gap:5px}
+.small-panel .ref-content p{font-size:12px}
+.small-panel .ref-content>svg{height:78px}
+.us-map.tradingview-widget-container{flex:1;height:330px;min-height:320px}
+.chart-meta{padding:5px 13px;font-size:12px}
+.sources-body .market-picks{margin:10px 0 14px}
+.sources-body .market-picks .btn{font-size:13px}
+.sources-body p{font-size:14px;line-height:1.55}
+.sources-body .spot-row button{justify-content:flex-start}
+.sources-body .spot-row small{font-variant-numeric:tabular-nums}
+.sources-body .feed-row{gap:5px}
+.sources-body .spot-row b{font-size:13px}
+#p-list{min-width:0}
+#market-wait .waiting>.row{flex-wrap:wrap;justify-content:center}
+@media(max-width:1180px){
+ .hybrid .tv-bar .tf.secondary{display:none}
+ .hybrid .tv-bar .periods{flex-wrap:wrap}
+}
+@media(max-width:790px){
+ .source-banner{font-size:12px;padding:6px 10px;gap:6px}
+ .source-banner .metal-live{order:3;flex-basis:100%}
+ .source-banner .metal-live small{font-size:11px}
+ .hybrid .tv-bar{gap:4px;padding:5px 8px}
+ .hybrid .tv-byline{flex-wrap:wrap;justify-content:flex-start;padding:5px 9px;row-gap:0}
+ .hybrid .tv-byline>span{flex-basis:100%}
+ .hybrid .tv-byline button{width:25px;height:25px}
+ .data-key{font-size:12px;padding:0 14px 12px}
+ .chart-meta{font-size:12px}
+ .sources-body .spot-row{display:grid;grid-template-columns:auto 1fr;gap:1px 8px}
+ .sources-body .spot-row small{grid-column:2;text-align:right}
+ .sources-body .feed-row .btn{font-size:12px;padding-inline:9px}
+ .sources-body .feed-row .brandicon{display:none}
+}
+
+.spot-update{display:contents}
+.ticker .stale-mark{color:var(--sub)}
